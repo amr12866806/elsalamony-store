@@ -27,6 +27,7 @@ header {
   transform: translateX(50%);
   border-radius: 20px;
   backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
   padding: 10px 20px;
   display: flex;
   justify-content: space-between;
