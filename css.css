@@ -1,0 +1,258 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+
+  font-family: "Cairo", "Tajawal", "Oswald", sans-serif;
+}
+body {
+  background-color: #111f30;
+}
+header {
+  background-color: #b3b3b349;
+   width: 90%;
+  position: fixed;
+  z-index: 1;
+  top: 15px;
+  left: 50%;
+  transform: translateX(-50%);
+  border-radius: 20px;
+  backdrop-filter: blur(20px);
+  padding: 10px;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+header h1 {
+  font-size: 30px;
+  color: white;
+}
+.drob {
+  display: flex;
+  justify-content: space-around;
+  flex-direction: column;
+  width: 30px;
+  height: 30px;
+}
+.drob span {
+  width: 100%;
+  height: 2px;
+  background-color: white;
+}
+.drob span:nth-child(2) {
+  width: 60%;
+  transition: 0.3s;
+}
+.drob:hover span:nth-child(2) {
+  width: 100%;
+}
+nav {
+  background-image: url(hero.webp);
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  height: 100vb;
+  position: relative;
+}
+nav div {
+  position: absolute;
+  right: 10%;
+  top: 30%;
+}
+nav div span {
+  background-color: #b3b3b32d;
+  padding: 2px 20px;
+  border-radius: 20px;
+  border: 1px solid rgb(104, 104, 104);
+  font-weight: bold;
+  font-size: 10px;
+}
+nav div h2 {
+  font-size: 15px;
+  color: white;
+  margin: 10px 0;
+}
+.continer {
+  width: 90%;
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  color: white;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+span {
+  color: #b3b3b3;
+}
+
+section {
+  margin-top: 50px;
+  border: 2px solid rgba(0, 174, 255, 0.677);
+  border-radius: 20px;
+  width: 100%;
+  box-shadow: 0 0 15px rgba(0, 174, 255, 0.573);
+  height: 100%;
+  position: relative;
+}
+section img {
+  width: 40%;
+  margin: 15px 10px;
+  border-radius: 20px;
+  transition: 1s;
+  z-index: 1500;
+}
+section p {
+  position: absolute;
+  left: 30px;
+  top: -25px;
+  background-color: #f99500;
+  color: black;
+  border-radius: 30px;
+  padding: 5px;
+  box-shadow: 0 0 10px #f99500;
+  font-weight: bold;
+}
+.a {
+  position: absolute;
+  right: 20px;
+  top: 15px;
+  width: 55%;
+  font-size: 13px;
+}
+.star {
+  color: #f99500;
+  margin: 10px 0;
+  font-size: 12px;
+}
+.s {
+  margin: 15px 0;
+}
+.s span {
+  background-color: #69696948;
+  padding: 3px 5px;
+  border-radius: 20px;
+  border: 1.5px solid rgb(98, 98, 98);
+}
+.price {
+  margin: 10px;
+}
+.offer {
+  background-color: #f9950055;
+  padding: 2px 20px;
+  border: 1px solid rgba(255, 162, 0, 0.617);
+  color: #f99500;
+  border-radius: 10px;
+}
+.price span:last-child {
+  font-size: 20px;
+  color: rgb(0, 213, 255);
+}
+.last {
+  margin: 15px 0;
+}
+.last span:first-child {
+  border: 1px solid #b3b3b3;
+  border-radius: 5px;
+  background-color: #b3b3b352;
+  padding: 4px 13px;
+  margin-left: 15px;
+  position: relative;
+}
+.p i {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+}
+.last span:last-child {
+  font-size: 15px;
+  font-weight: bold;
+  color: white;
+  background-image: linear-gradient(
+    to right,
+    rgb(0, 213, 255),
+    rgb(0, 115, 255)
+  );
+  padding: 5px 50px;
+  border-radius: 10px;
+}
+img:hover {
+  transform: rotate(360deg) scale(1.03);
+  opacity: 0.9;
+}
+@media (max-width: 992px) {
+  .continer {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 786px) {
+  header {
+    width: 94%;
+    padding: 10px 14px;
+    justify-content: space-between;
+  }
+
+  header h1 {
+    font-size: 20px;
+  }
+
+  nav {
+    height: 55vh;
+  }
+
+  .continer {
+    position: static;
+    transform: none;
+    width: 94%;
+    margin: 24px auto;
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  section {
+    margin-top: 24px;
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+  }
+
+  section img {
+    width: 100%;
+    max-height: 220px;
+    object-fit: cover;
+    margin: 0;
+  }
+
+  section p {
+    position: static;
+    align-self: flex-start;
+    margin-bottom: -6px;
+  }
+
+  .a {
+    position: static;
+    width: 100%;
+    font-size: 14px;
+  }
+
+  .s {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+
+  .last {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .last span:last-child {
+    flex: 1;
+    text-align: center;
+    padding: 10px 12px;
+  }
+}
